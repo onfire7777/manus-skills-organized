@@ -1,0 +1,142 @@
+# 01-security
+
+Security skills: pentesting, exploits, hardening, crypto, AppSec/NetSec
+
+**134** skills in this category.
+
+## Skills
+
+- **[`address-sanitizer`](address-sanitizer/)** — AddressSanitizer detects memory errors during fuzzing. Use when fuzzing C/C++ code to find buffer overflows and use-after-free bugs.
+- **[`aflpp`](aflpp/)** — AFL++ is a fork of AFL with better fuzzing performance and advanced features. Use for multi-core fuzzing of C/C++ projects.
+- **[`agentic-actions-auditor`](agentic-actions-auditor/)** — Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex
+- **[`algorand-vulnerability-scanner`](algorand-vulnerability-scanner/)** — Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validatio
+- **[`analyzing-cyber-kill-chain`](analyzing-cyber-kill-chain/)** — Analyzes intrusion activity against the Lockheed Martin Cyber Kill Chain framework to identify which phases an adversary has completed, wher
+- **[`analyzing-indicators-of-compromise`](analyzing-indicators-of-compromise/)** — Analyzes indicators of compromise (IOCs) including IP addresses, domains, file hashes, URLs, and email artifacts to determine maliciousness 
+- **[`analyzing-network-packets-with-scapy`](analyzing-network-packets-with-scapy/)** — Craft, send, sniff, and dissect network packets using Scapy for protocol analysis, network reconnaissance, and traffic anomaly detection in 
+- **[`analyzing-network-traffic-with-wireshark`](analyzing-network-traffic-with-wireshark/)** — Captures and analyzes network packet data using Wireshark and tshark to identify malicious traffic patterns, diagnose protocol issues, extra
+- **[`analyzing-ransomware-encryption-mechanisms`](analyzing-ransomware-encryption-mechanisms/)** — Analyzes encryption algorithms, key management, and file encryption routines used by ransomware families to assess decryption feasibility, i
+- **[`atheris`](atheris/)** — Atheris is a coverage-guided Python fuzzer based on libFuzzer. Use for fuzzing pure Python code and Python C extensions.
+- **[`breach`](breach/)** — レッドチームエンジニアリングエージェント。攻撃シナリオ設計、脅威モデリング、MITRE ATT&CK/OWASP適用、Purple Team演習、AI/LLMレッドチーミングを担当。セキュリティ検証が必要な時に使用。
+- **[`breach-72h-notification`](breach-72h-notification/)** — Executes the GDPR Article 33 mandatory breach notification to the supervisory authority within 72 hours of becoming aware of a personal data
+- **[`breach-detection-system`](breach-detection-system/)** — Implements technical breach detection capabilities including SIEM integration, DLP alert configuration, anomaly detection rules, and insider
+- **[`breach-forensics`](breach-forensics/)** — Conducts digital forensics investigations following a personal data breach, covering evidence preservation, chain of custody documentation, 
+- **[`breach-response-playbook`](breach-response-playbook/)** — Builds a comprehensive breach response team playbook defining CSIRT and privacy team structure with named roles (incident commander, legal c
+- **[`breach-simulation`](breach-simulation/)** — Designs and executes tabletop breach simulation exercises for testing organizational breach response capabilities. Covers scenario creation 
+- **[`building-cloud-siem-with-sentinel`](building-cloud-siem-with-sentinel/)** — This skill covers deploying Microsoft Sentinel as a cloud-native SIEM and SOAR platform for centralized security operations. It details conf
+- **[`building-incident-response-playbook`](building-incident-response-playbook/)** — Designs and documents structured incident response playbooks that define step-by-step procedures for specific incident types aligned with NI
+- **[`building-ransomware-playbook-with-cisa-framework`](building-ransomware-playbook-with-cisa-framework/)** — Builds a structured ransomware incident response playbook aligned with the CISA StopRansomware Guide and NIST Cybersecurity Framework. Cover
+- **[`burpsuite-project-parser`](burpsuite-project-parser/)** — Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patte
+- **[`busybox-on-windows`](busybox-on-windows/)** — How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.
+- **[`cairo-vulnerability-scanner`](cairo-vulnerability-scanner/)** — Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address c
+- **[`cargo-fuzz`](cargo-fuzz/)** — cargo-fuzz is the de facto fuzzing tool for Rust projects using Cargo. Use for fuzzing Rust code with libFuzzer backend.
+- **[`cf-crawl`](cf-crawl/)** — Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion, and saves results as 
+- **[`codeql`](codeql/)** — Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on "run codeql"
+- **[`compliance-audit`](compliance-audit/)** — Regulatory compliance auditing across GDPR, HIPAA, PCI DSS, SOC 2, and ISO frameworks with automated evidence collection and gap analysis. U
+- **[`conducting-api-security-testing`](conducting-api-security-testing/)** — Conducts security testing of REST, GraphQL, and gRPC APIs to identify vulnerabilities in authentication, authorization, rate limiting, input
+- **[`conducting-cloud-incident-response`](conducting-cloud-incident-response/)** — Responds to security incidents in cloud environments (AWS, Azure, GCP) by performing identity-based containment, cloud-native log analysis, 
+- **[`conducting-gdpr-dpia`](conducting-gdpr-dpia/)** — Guides the end-to-end GDPR Data Protection Impact Assessment process under Article 35, including mandatory trigger identification per Art. 3
+- **[`conducting-internal-network-penetration-test`](conducting-internal-network-penetration-test/)** — Execute an internal network penetration test simulating an insider threat or post-breach attacker to identify lateral movement paths, privil
+- **[`conducting-malware-incident-response`](conducting-malware-incident-response/)** — Responds to malware infections across enterprise endpoints by identifying the malware family, determining infection vectors, assessing sprea
+- **[`conducting-memory-forensics-with-volatility`](conducting-memory-forensics-with-volatility/)** — Performs memory forensics analysis using Volatility 3 to extract evidence of malware execution, process injection, network connections, and 
+- **[`conducting-network-penetration-test`](conducting-network-penetration-test/)** — Conducts comprehensive network penetration tests against authorized target environments by performing host discovery, port scanning, service
+- **[`conducting-phishing-incident-response`](conducting-phishing-incident-response/)** — Responds to phishing incidents by analyzing reported emails, extracting indicators, assessing credential compromise, quarantining malicious 
+- **[`conducting-social-engineering-penetration-test`](conducting-social-engineering-penetration-test/)** — Design and execute a social engineering penetration test including phishing, vishing, smishing, and physical pretexting campaigns to measure
+- **[`configuring-ldap-security-hardening`](configuring-ldap-security-hardening/)** — Harden LDAP directory services against common attacks including credential harvesting, LDAP injection, anonymous binding, and channel bindin
+- **[`configuring-microsegmentation-for-zero-trust`](configuring-microsegmentation-for-zero-trust/)** — Configure microsegmentation policies to enforce least-privilege workload-to-workload access using tools like VMware NSX, Illumio, and Calico
+- **[`configuring-oauth2-authorization-flow`](configuring-oauth2-authorization-flow/)** — Configure secure OAuth 2.0 authorization flows including Authorization Code with PKCE, Client Credentials, and Device Authorization Grant. T
+- **[`configuring-pfsense-firewall-rules`](configuring-pfsense-firewall-rules/)** — Configures pfSense firewall rules, NAT policies, VPN tunnels, and traffic shaping to enforce network segmentation, control traffic flow, and
+- **[`configuring-snort-ids-for-intrusion-detection`](configuring-snort-ids-for-intrusion-detection/)** — Installs, configures, and tunes Snort 3 intrusion detection system to monitor network traffic for malicious activity using custom and commun
+- **[`constant-time-analysis`](constant-time-analysis/)** — Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on 
+- **[`constant-time-testing`](constant-time-testing/)** — Constant-time testing detects timing side channels in cryptographic code. Use when auditing crypto implementations for timing vulnerabilitie
+- **[`cosmos-vulnerability-scanner`](cosmos-vulnerability-scanner/)** — Scans Cosmos SDK blockchains for 9 consensus-critical vulnerabilities including non-determinism, incorrect signers, ABCI panics, and roundin
+- **[`defense-in-depth`](defense-in-depth/)** — Use when invalid data causes failures deep in execution, requiring validation at multiple system layers - validates at every layer data pass
+- **[`deploy-to-vercel`](deploy-to-vercel/)** — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link
+- **[`deploying-edr-agent-with-crowdstrike`](deploying-edr-agent-with-crowdstrike/)** — Deploys and configures CrowdStrike Falcon EDR agents across enterprise endpoints to enable real-time threat detection, behavioral analysis, 
+- **[`detecting-insider-data-exfiltration-via-dlp`](detecting-insider-data-exfiltration-via-dlp/)** — Detects insider data exfiltration by analyzing DLP policy violations, file access patterns, upload volume anomalies, and off-hours activity 
+- **[`detecting-oauth-token-theft`](detecting-oauth-token-theft/)** — Detects and responds to OAuth token theft and replay attacks in cloud environments, focusing on Microsoft Entra ID (Azure AD) token protecti
+- **[`detecting-sql-injection-via-waf-logs`](detecting-sql-injection-via-waf-logs/)** — Analyze WAF (ModSecurity/AWS WAF/Cloudflare) logs to detect SQL injection attack campaigns. Parses ModSecurity audit logs and JSON WAF event
+- **[`differential-review`](differential-review/)** — Performs security-focused differential review of code changes (PRs, commits, diffs). Adapts analysis depth to codebase size, uses git histor
+- **[`firebase-apk-scanner`](firebase-apk-scanner/)** — Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed clo
+- **[`fuzzing-dictionary`](fuzzing-dictionary/)** — Fuzzing dictionaries guide fuzzers with domain-specific tokens. Use when fuzzing parsers, protocols, or format-specific code.
+- **[`fuzzing-obstacles`](fuzzing-obstacles/)** — Techniques for patching code to overcome fuzzing obstacles. Use when checksums, global state, or other barriers block fuzzer progress.
+- **[`guardian`](guardian/)** — Git/PRの番人。変更の本質を見極め、適切な粒度・命名・戦略を提案する。PR準備、コミット戦略が必要な時に使用。
+- **[`hardening-docker-daemon-configuration`](hardening-docker-daemon-configuration/)** — Harden the Docker daemon by configuring daemon.json with user namespace remapping, TLS authentication, rootless mode, and CIS benchmark cont
+- **[`harness-writing`](harness-writing/)** — Techniques for writing effective fuzzing harnesses across languages. Use when creating new fuzz targets or improving existing harness code.
+- **[`implementing-aes-encryption-for-data-at-rest`](implementing-aes-encryption-for-data-at-rest/)** — AES (Advanced Encryption Standard) is a symmetric block cipher standardized by NIST (FIPS 197) used to protect classified and sensitive data
+- **[`implementing-api-gateway-security-controls`](implementing-api-gateway-security-controls/)** — Implements security controls at the API gateway layer including authentication enforcement, rate limiting, request validation, IP allowlisti
+- **[`implementing-api-rate-limiting-and-throttling`](implementing-api-rate-limiting-and-throttling/)** — Implements API rate limiting and throttling controls using token bucket, sliding window, and fixed window algorithms to protect against brut
+- **[`implementing-api-security-posture-management`](implementing-api-security-posture-management/)** — Implement API Security Posture Management to continuously discover, classify, and score APIs based on risk while enforcing security policies
+- **[`implementing-attack-surface-management`](implementing-attack-surface-management/)** — Implements external attack surface management (EASM) using Shodan, Censys, and ProjectDiscovery tools (subfinder, httpx, nuclei) for asset d
+- **[`implementing-aws-iam-permission-boundaries`](implementing-aws-iam-permission-boundaries/)** — Configure IAM permission boundaries in AWS to delegate role creation to developers while enforcing maximum privilege limits set by the secur
+- **[`implementing-aws-security-hub-compliance`](implementing-aws-security-hub-compliance/)** — Implementing AWS Security Hub to aggregate security findings across AWS accounts, enable compliance standards like CIS AWS Foundations and P
+- **[`implementing-azure-ad-privileged-identity-management`](implementing-azure-ad-privileged-identity-management/)** — Configure Microsoft Entra Privileged Identity Management to enforce just-in-time role activation, approval workflows, and access reviews for
+- **[`implementing-beyondcorp-zero-trust-access-model`](implementing-beyondcorp-zero-trust-access-model/)** — Implementing Google's BeyondCorp zero trust access model to eliminate implicit trust from the network perimeter, enforce identity-aware acce
+- **[`implementing-cloud-dlp-for-data-protection`](implementing-cloud-dlp-for-data-protection/)** — Implementing Cloud Data Loss Prevention (DLP) using Amazon Macie, Azure Information Protection, and Google Cloud DLP API to discover, classi
+- **[`implementing-cloud-security-posture-management`](implementing-cloud-security-posture-management/)** — Implementing Cloud Security Posture Management (CSPM) to continuously monitor multi-cloud environments for misconfigurations, compliance vio
+- **[`implementing-cloud-waf-rules`](implementing-cloud-waf-rules/)** — This skill covers deploying and tuning Web Application Firewall rules on AWS WAF, Azure WAF, and Cloudflare to protect cloud-hosted applicat
+- **[`implementing-cloud-workload-protection`](implementing-cloud-workload-protection/)** — Implements cloud workload protection using boto3 and google-cloud APIs for runtime security monitoring, process anomaly detection, and file 
+- **[`implementing-code-signing-for-artifacts`](implementing-code-signing-for-artifacts/)** — This skill covers implementing code signing for build artifacts to ensure integrity and authenticity throughout the software supply chain. I
+- **[`implementing-container-network-policies-with-calico`](implementing-container-network-policies-with-calico/)** — Enforce Kubernetes network segmentation using Calico CNI network policies and global network policies to control pod-to-pod traffic, restric
+- **[`implementing-continuous-security-validation-with-bas`](implementing-continuous-security-validation-with-bas/)** — Deploy Breach and Attack Simulation tools to continuously validate security control effectiveness by safely emulating real-world attack tech
+- **[`implementing-data-minimization-architecture`](implementing-data-minimization-architecture/)** — Architecture patterns for GDPR Article 5(1)(c) data minimization and Article 25(1) data protection by design. Covers field-level encryption,
+- **[`implementing-data-protection-by-default`](implementing-data-protection-by-default/)** — Technical implementation of GDPR Article 25(2) data protection by default. Covers strictest privacy settings as default configuration, minim
+- **[`implementing-ddos-mitigation-with-cloudflare`](implementing-ddos-mitigation-with-cloudflare/)** — Configure Cloudflare DDoS protection with managed rulesets, rate limiting, WAF rules, Bot Management, and origin protection to mitigate volu
+- **[`implementing-deception-based-detection-with-canarytoken`](implementing-deception-based-detection-with-canarytoken/)** — Deploy and monitor Canary Tokens via the Thinkst Canary API for deception-based breach detection using web bug tokens, DNS tokens, document 
+- **[`implementing-delinea-secret-server-for-pam`](implementing-delinea-secret-server-for-pam/)** — Implements Delinea Secret Server for privileged access management (PAM) including secret vault configuration, role-based access policies, au
+- **[`implementing-devsecops-security-scanning`](implementing-devsecops-security-scanning/)** — Integrates Static Application Security Testing (SAST), Dynamic Application Security Testing (DAST), and Software Composition Analysis (SCA) 
+- **[`implementing-diamond-model-analysis`](implementing-diamond-model-analysis/)** — The Diamond Model of Intrusion Analysis provides a structured framework for analyzing cyber intrusions by examining four core features - Adv
+- **[`implementing-digital-signatures-with-ed25519`](implementing-digital-signatures-with-ed25519/)** — Ed25519 is a high-performance digital signature algorithm using the Edwards curve Curve25519. It provides 128-bit security with 64-byte sign
+- **[`implementing-disk-encryption-with-bitlocker`](implementing-disk-encryption-with-bitlocker/)** — Implements full disk encryption using Microsoft BitLocker on Windows endpoints to protect data at rest from unauthorized access in case of d
+- **[`implementing-dmarc-dkim-spf-email-security`](implementing-dmarc-dkim-spf-email-security/)** — SPF, DKIM, and DMARC form the three pillars of email authentication. Together they prevent domain spoofing, validate message integrity, and 
+- **[`implementing-ebpf-security-monitoring`](implementing-ebpf-security-monitoring/)** — Implements eBPF-based security monitoring using Cilium Tetragon for real-time process execution tracking, network connection observability, 
+- **[`implementing-end-to-end-encryption-for-messaging`](implementing-end-to-end-encryption-for-messaging/)** — End-to-end encryption (E2EE) ensures that only the communicating parties can read messages, with no intermediary (including the server) able
+- **[`implementing-endpoint-detection-with-wazuh`](implementing-endpoint-detection-with-wazuh/)** — Deploy and configure Wazuh SIEM/XDR for endpoint detection including agent management, custom decoder and rule XML creation, alert querying 
+- **[`implementing-envelope-encryption-with-aws-kms`](implementing-envelope-encryption-with-aws-kms/)** — Envelope encryption is a strategy where data is encrypted with a data encryption key (DEK), and the DEK itself is encrypted with a master ke
+- **[`implementing-file-integrity-monitoring-with-aide`](implementing-file-integrity-monitoring-with-aide/)** — Configure AIDE (Advanced Intrusion Detection Environment) for file integrity monitoring including baseline creation, scheduled integrity che
+- **[`implementing-homomorphic-encryption`](implementing-homomorphic-encryption/)** — Guide to implementing homomorphic encryption for privacy-preserving computation under GDPR. Covers scheme selection (BFV, BGV, CKKS, TFHE), 
+- **[`implementing-identity-verification-for-zero-trust`](implementing-identity-verification-for-zero-trust/)** — Implement continuous identity verification for zero trust using phishing-resistant MFA (FIDO2/WebAuthn), risk-based conditional access, and 
+- **[`implementing-mtls-for-zero-trust-services`](implementing-mtls-for-zero-trust-services/)** — Configures mutual TLS (mTLS) authentication between microservices using Python cryptography library for certificate generation and ssl modul
+- **[`implementing-secure-multi-party-computation`](implementing-secure-multi-party-computation/)** — Implementation guide for secure multi-party computation enabling privacy-preserving analytics across organizations. Covers secret sharing, g
+- **[`insecure-defaults`](insecure-defaults/)** — Detects fail-open insecure defaults (hardcoded secrets, weak auth, permissive security) that allow apps to run insecurely in production. Use
+- **[`kubernetes-security-policies`](kubernetes-security-policies/)** — Kubernetes security policies, RBAC, and Pod Security Standards for hardened cluster deployments. Use when implementing cluster security, def
+- **[`libfuzzer`](libfuzzer/)** — Coverage-guided fuzzer built into LLVM for C/C++ projects. Use for fuzzing C/C++ code that can be compiled with Clang.
+- **[`llm-security`](llm-security/)** — Security guidelines for LLM applications based on OWASP Top 10 for LLM 2025. Use when building LLM apps, reviewing AI security, implementing
+- **[`network-101`](network-101/)** — This skill should be used when the user asks to "set up a web server", "configure HTTP or HTTPS", "perform SNMP enumeration", "configure SMB
+- **[`ossfuzz`](ossfuzz/)** — OSS-Fuzz provides free continuous fuzzing for open source projects. Use when setting up continuous fuzzing infrastructure or enrolling proje
+- **[`owasp-security`](owasp-security/)** — Use when reviewing code for security vulnerabilities, implementing authentication/authorization, handling user input, or discussing web appl
+- **[`pii-detection-pipeline`](pii-detection-pipeline/)** — Build automated PII detection and redaction pipelines using spaCy NER, Microsoft Presidio, and AWS Macie integration. Includes confidence sc
+- **[`pol-probe`](pol-probe/)** — Define a Proof of Life probe to test a risky hypothesis cheaply. Use when you need harsh truth before building real product.
+- **[`polyglot`](polyglot/)** — 国際化（i18n）・ローカライズ（l10n）スペシャリスト。ハードコード文字列のt()関数化、Intl APIによる日付/通貨/数値フォーマット、翻訳キー構造管理、RTLレイアウト対応。多言語対応、i18nセットアップが必要な時に使用。
+- **[`sarif-parsing`](sarif-parsing/)** — Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. Triggers on "parse sarif", "read scan r
+- **[`sast-configuration`](sast-configuration/)** — Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. Use when setting up se
+- **[`seatbelt-sandboxer`](seatbelt-sandboxer/)** — Generates minimal macOS Seatbelt sandbox configurations. Use when sandboxing, isolating, or restricting macOS applications with allowlist-ba
+- **[`secrets-management`](secrets-management/)** — Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling se
+- **[`secure-coding-practices`](secure-coding-practices/)** — Secure coding practices and defensive programming patterns for building security-first applications. Use when implementing authentication, h
+- **[`secure-workflow-guide`](secure-workflow-guide/)** — Guides through Trail of Bits' 5-step secure development workflow. Runs Slither scans, checks special features (upgradeability/ERC conformanc
+- **[`semgrep`](semgrep/)** — Run Semgrep static analysis scan on a codebase using parallel subagents. Supports two scan modes — "run all" (full ruleset coverage) and "im
+- **[`semgrep-rule-creator`](semgrep-rule-creator/)** — Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or buil
+- **[`semgrep-rule-variant-creator`](semgrep-rule-variant-creator/)** — Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule a
+- **[`sentinel`](sentinel/)** — 静的セキュリティ分析エージェント。ハードコードされたシークレット検出、SQLインジェクション防止、入力バリデーション、セキュリティヘッダー設定、依存関係CVEスキャンを担当。セキュリティ監査、脆弱性修正が必要な時に使用。
+- **[`sigil`](sigil/)** — プロジェクトのコードベース・技術スタック・規約を分析し、そのプロジェクトに最適化されたClaude Codeスキルを動的に生成するメタツーリングエージェント。.claude/skills/ と .agents/skills/ の両方にスキルを配置し開発効率を向上。
+- **[`skill-security-auditor`](skill-security-auditor/)** — Security audit and vulnerability scanner for AI agent skills before installation. Use when: (1) evaluating a skill from an untrusted source,
+- **[`smtp-penetration-testing`](smtp-penetration-testing/)** — This skill should be used when the user asks to "perform SMTP penetration testing", "enumerate email users", "test for open mail relays", "g
+- **[`solana-vulnerability-scanner`](solana-vulnerability-scanner/)** — Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and 
+- **[`spec-miner`](spec-miner/)** — Reverse-engineering specialist that extracts specifications from existing codebases. Use when working with legacy or undocumented systems, i
+- **[`spec-to-code-compliance`](spec-to-code-compliance/)** — Verifies code implements exactly what documentation specifies for blockchain audits. Use when comparing code against whitepapers, finding ga
+- **[`specter`](specter/)** — 並行性・非同期処理・リソース管理の「見えない」問題を狩る幽霊ハンター。Race Condition、Memory Leak、Resource Leak、Deadlockを検出・分析・レポート。コードは書かない。検出結果の修正はBuilderに委譲。
+- **[`sql-injection-testing`](sql-injection-testing/)** — This skill should be used when the user asks to "test for SQL injection vulnerabilities", "perform SQLi attacks", "bypass authentication usi
+- **[`stride-analysis-patterns`](stride-analysis-patterns/)** — Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or cre
+- **[`substrate-vulnerability-scanner`](substrate-vulnerability-scanner/)** — Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin 
+- **[`supply-chain-risk-auditor`](supply-chain-risk-auditor/)** — Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply chain attack surface, evaluating dependenc
+- **[`threat-modeling-techniques`](threat-modeling-techniques/)** — Threat modeling methodologies using STRIDE, attack trees, and risk assessment for proactive security analysis. Use when designing secure sys
+- **[`token-integration-analyzer`](token-integration-analyzer/)** — Token integration and implementation analyzer based on Trail of Bits' token integration checklist. Analyzes token implementations for ERC20/
+- **[`ton-vulnerability-scanner`](ton-vulnerability-scanner/)** — Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and 
+- **[`top-100-web-vulnerabilities-reference`](top-100-web-vulnerabilities-reference/)** — This skill should be used when the user asks to "identify web application vulnerabilities", "explain common security flaws", "understand vul
+- **[`vigil`](vigil/)** — Detection Engineeringエージェント。Sigma/YARAルール設計、検出カバレッジマッピング、脅威ハンティング仮説設計、Purple Team Blue側実行、Detection-as-Code CI/CD統合を担当。防御的セキュリティ検証が必要な時に使用。
+- **[`vulnerability-scanner`](vulnerability-scanner/)** — Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritization.
+- **[`warden`](warden/)** — V.A.I.R.E.品質基準（Value/Agency/Identity/Resilience/Echo）の守護者。リリース前評価、スコアカード査定、合否判定を担当。UX品質ゲートが必要な時に使用。コードは書かない。
+- **[`windows-privilege-escalation`](windows-privilege-escalation/)** — This skill should be used when the user asks to "escalate privileges on Windows," "find Windows privesc vectors," "enumerate Windows for pri
+- **[`wireshark-network-traffic-analysis`](wireshark-network-traffic-analysis/)** — This skill should be used when the user asks to "analyze network traffic with Wireshark", "capture packets for troubleshooting", "filter PCA
+- **[`workflow-security-audit`](workflow-security-audit/)** — Comprehensive security assessment and remediation. Use for security reviews, compliance checks, vulnerability assessments.
+- **[`wycheproof`](wycheproof/)** — Wycheproof provides test vectors for validating cryptographic implementations. Use when testing crypto code for known attacks and edge cases
+- **[`yara-rule-authoring`](yara-rule-authoring/)** — Guides authoring of high-quality YARA-X detection rules for malware identification. Use when writing, reviewing, or optimizing YARA rules. C

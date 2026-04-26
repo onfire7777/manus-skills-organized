@@ -1,0 +1,121 @@
+# 03-frontend-design
+
+Frontend and design: UI/UX, web frontend, design systems, accessibility
+
+**113** skills in this category.
+
+## Skills
+
+- **[`3d-web-experience`](3d-web-experience/)** — Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product config
+- **[`accessibility`](accessibility/)** — Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to "improve accessibility", "a11y audit", "WCAG compliance
+- **[`accessibility-compliance`](accessibility-compliance/)** — Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive technology support. Use when aud
+- **[`accessibility-testing`](accessibility-testing/)** — Use for WCAG compliance testing and assistive technology validation. Covers axe-core (programmatic API, Playwright/React integrations), Pa11
+- **[`artisan`](artisan/)** — React/Vue/Svelteの本番フロントエンド実装職人。Hooks設計、状態管理、Server Components、フォーム処理、データフェッチングを担当。Forgeのプロトタイプを本番品質コードに変換。本番フロントエンド実装が必要な時に使用。
+- **[`brand-analyzer`](brand-analyzer/)** — This skill should be used when the user requests brand analysis, brand guidelines creation, brand audits, or establishing brand identity and
+- **[`brand-guidelines`](brand-guidelines/)** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use
+- **[`brand-narrative`](brand-narrative/)** — Extract brand tone and generate multi-version brand narratives and naming proposals
+- **[`ckmdesign`](ckmdesign/)** — Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (5
+- **[`ckmdesign-system`](ckmdesign-system/)** — Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacin
+- **[`ckmui-styling`](ckmui-styling/)** — Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, a
+- **[`cognitive-design`](cognitive-design/)** — Use when designing visual interfaces, data visualizations, educational content, or presentations and need to ground decisions in cognitive p
+- **[`color-palette`](color-palette/)** — Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants
+- **[`colormind`](colormind/)** — Generate color palettes and get color suggestions via the Colormind.io API (list models, generate palettes with optional locked colors).
+- **[`core-web-vitals`](core-web-vitals/)** — Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core Web Vitals", "fix LC
+- **[`d3-visualization`](d3-visualization/)** — Use when creating custom, interactive data visualizations with D3.js—building bar/line/scatter charts from scratch, creating network diagram
+- **[`design-audit`](design-audit/)** — Perform comprehensive audit of interface quality across accessibility, performance, theming, and responsive design. Generates detailed repor
+- **[`design-evaluation-audit`](design-evaluation-audit/)** — Use when systematically evaluating existing designs for cognitive alignment, conducting design reviews or critiques, diagnosing usability is
+- **[`design-everyday-things`](design-everyday-things/)** — Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions "why
+- **[`design-harden`](design-harden/)** — Improve interface resilience through better error handling, i18n support, text overflow handling, and edge case management. Makes interfaces
+- **[`design-hook`](design-hook/)** — Design a Uniswap V4 hook architecture without code generation. Use when user wants to plan a hook, understand which callbacks to use, or rev
+- **[`design-integration`](design-integration/)** — Design a Uniswap integration architecture. Use when user is building a project that needs to integrate Uniswap and wants recommendations on 
+- **[`design-mirror`](design-mirror/)** — Replicate the visual style of any website and apply it to your existing codebase. Use this skill whenever the user wants to match a site's d
+- **[`design-of-experiments`](design-of-experiments/)** — Use when optimizing multi-factor systems with limited experimental budget, screening many variables to find the vital few, discovering inter
+- **[`design-optimize`](design-optimize/)** — Improve interface performance across loading speed, rendering, animations, images, and bundle size. Makes experiences faster and smoother.
+- **[`design-review`](design-review/)** — Review a web app or page for visual design quality — layout, typography, spacing, colour, hierarchy, consistency, interaction patterns, and 
+- **[`design-sprint`](design-sprint/)** — Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions "design sprint", "
+- **[`design-system-components`](design-system-components/)** — Patterns for building design system components using Surface primitives, CVA variants, and consistent styling. Use when building reusable UI
+- **[`design-system-creation`](design-system-creation/)** — Complete workflow for creating distinctive design systems from scratch. Orchestrates aesthetic documentation, token architecture, components
+- **[`design-system-patterns`](design-system-patterns/)** — Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design toke
+- **[`design-system-starter`](design-system-starter/)** — Use this skill when creating or evolving design systems for applications. Provides design token structures, component architecture patterns,
+- **[`design-to-code`](design-to-code/)** — Implements UI from design mockups (Figma, Sketch, or image) with pixel-accurate layout, responsive behavior, and design tokens. Use when 还原设
+- **[`distinctive-design-systems`](distinctive-design-systems/)** — Patterns for creating design systems with personality and distinctive aesthetics. Covers aesthetic documentation, color token architecture, 
+- **[`favicon-gen`](favicon-gen/)** — Generate custom favicons from logos, text, or brand colours. Produces all required formats: favicon.svg, favicon.ico, apple-touch-icon.png, 
+- **[`figma-implement-design`](figma-implement-design/)** — Translate Figma nodes into production-ready code with 1:1 visual fidelity using the Figma MCP workflow (design context, screenshots, assets,
+- **[`frontend-design-principles`](frontend-design-principles/)** — Create polished, intentional frontend interfaces. Use this skill when building any UI — dashboards, admin panels, landing pages, marketing s
+- **[`graphic-design`](graphic-design/)** — Support design understanding from basic visuals to professional production and theory.
+- **[`gsap-core`](gsap-core/)** — Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, pref
+- **[`gsap-frameworks`](gsap-frameworks/)** — Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wa
+- **[`gsap-performance`](gsap-performance/)** — Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations,
+- **[`gsap-plugins`](gsap-plugins/)** — Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, Scramble
+- **[`gsap-react`](gsap-react/)** — Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks 
+- **[`gsap-scrolltrigger`](gsap-scrolltrigger/)** — Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based a
+- **[`gsap-timeline`](gsap-timeline/)** — Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing k
+- **[`gsap-utils`](gsap-utils/)** — Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks abou
+- **[`hooked-ux`](hooked-ux/)** — Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions "users ar
+- **[`icon-set-generator`](icon-set-generator/)** — Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an ico
+- **[`imagegen`](imagegen/)** — Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/mask, background remov
+- **[`impeccable-frontend-design`](impeccable-frontend-design/)** — Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components
+- **[`infographic`](infographic/)** — Generate high-density infographics with structured layout and style choices and bundled generation tooling. Use when the user asks to create
+- **[`interaction-design`](interaction-design/)** — Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, i
+- **[`interactive-portfolio`](interactive-portfolio/)** — Expert in building portfolios that actually land jobs and clients - not just showing work, but creating memorable experiences. Covers develo
+- **[`ios-hig-design`](ios-hig-design/)** — Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions "iPhone app", "iPad layout", "SwiftUI", 
+- **[`landing-page`](landing-page/)** — Generate a complete, deployable landing page from a brief. Produces a single self-contained HTML file with Tailwind CSS (via CDN), responsiv
+- **[`manim`](manim/)** — Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos with programmatic con
+- **[`mermaid-diagrams`](mermaid-diagrams/)** — Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software thro
+- **[`microinteractions`](microinteractions/)** — Design the small details — triggers, rules, feedback, loops and modes — that separate good products from great ones. Use when the user menti
+- **[`minimalist-design-system`](minimalist-design-system/)** — 专家级前端架构师与UI/UX设计系统集成指南。极简现代主义设计系统，帮助将精密设计系统无缝集成到现有代码库。适用于：前端组件开发、UI设计实现、设计令牌配置、Tailwind CSS定制、响应式布局、动效设计、无障碍优化。触发场景：用户需要实现极简现代风格UI、配置设计令牌、创建
+- **[`mobile-design`](mobile-design/)** — Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Te
+- **[`motion-canvas`](motion-canvas/)** — Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic 
+- **[`muapi-logo-creator`](muapi-logo-creator/)** — Engineer professional-grade brand logos using geometric primitives and negative space — generates minimalist, scalable vector-style marks vi
+- **[`next-best-practices`](next-best-practices/)** — Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font o
+- **[`next-cache-components`](next-cache-components/)** — Next.js 16 Cache Components - PPR, use cache directive, cacheLife, cacheTag, updateTag
+- **[`next-upgrade`](next-upgrade/)** — Upgrade Next.js to the latest version following official migration guides and codemods
+- **[`onboarding-ux`](onboarding-ux/)** — Audit and generate in-app user guidance — onboarding flows, empty states, tooltips, feature tours, contextual help, defaults, and inline hin
+- **[`openclaw-color-palette`](openclaw-color-palette/)** — Design-grade color processing suite — generate harmonious palettes from any seed color, check WCAG 2.1 AA/AAA contrast accessibility, conver
+- **[`palette`](palette/)** — ユーザビリティ改善、インタラクション品質向上、認知負荷軽減、フィードバック設計、a11y対応。UXの使い勝手を良くしたい、操作感を改善したい時に使用。
+- **[`perf-astro`](perf-astro/)** — Astro-specific performance optimizations for 95+ Lighthouse scores. Covers critical CSS inlining, compression, font loading, and LCP optimiz
+- **[`perf-lighthouse`](perf-lighthouse/)** — Run Lighthouse audits locally via CLI or Node API, parse and interpret reports, and set performance budgets. Use when measuring site perform
+- **[`perf-web-optimization`](perf-web-optimization/)** — Optimize web performance: bundle size, images, caching, lazy loading, and overall page speed. Use when site is slow, reducing bundle size, f
+- **[`positioning-statement`](positioning-statement/)** — Create a Geoffrey Moore-style positioning statement. Use when clarifying who you serve, what problem you solve, your category, and why you'r
+- **[`printable-cards`](printable-cards/)** — Create beautiful printable foldable greeting cards (birthday, thank you, etc.) as PDFs. Use when the user asks to make, design, or create a 
+- **[`product-showcase`](product-showcase/)** — Generate a comprehensive marketing website for a web app — multi-page with real screenshots, animated GIF walkthroughs, feature deep-dives, 
+- **[`refactoring-ui`](refactoring-ui/)** — Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions "my UI looks off", "fix the design", "Tailw
+- **[`responsive-design`](responsive-design/)** — Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when bu
+- **[`responsiveness-check`](responsiveness-check/)** — Test website responsiveness across viewport widths using browser automation. Resizes a single session through breakpoints, screenshots each 
+- **[`roier-seo`](roier-seo/)** — Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/performance/accessibility s
+- **[`scaffold-nextjs`](scaffold-nextjs/)** — Scaffolds a production-ready Next.js turborepo with TypeScript, Tailwind CSS, the shadcn/ui CLI, Blode UI components from the ui.blode.co re
+- **[`scroll-experience`](scroll-experience/)** — Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web
+- **[`seo`](seo/)** — Optimize for search engine visibility and ranking. Use when asked to "improve SEO", "optimize for search", "fix meta tags", "add structured 
+- **[`shadcn`](shadcn/)** — Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Provides project context, componen
+- **[`shadcn-ui`](shadcn-ui/)** — Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, custom
+- **[`showcase`](showcase/)** — Storybookストーリー作成・カタログ管理・Visual Regression連携。UIコンポーネントのドキュメント化、ビジュアルテスト、CSF 3.0形式のStory作成が必要な時に使用。Forgeの成果物を「見せる形」に整える。React Cosmos対応。
+- **[`sketch`](sketch/)** — Gemini APIを使用したAI画像生成コードの作成。テキストから画像生成、画像編集、プロンプト最適化を担当。画像生成コードが必要な時に使用。
+- **[`svg-logo-designer`](svg-logo-designer/)** — Create professional SVG logos from descriptions and design specifications. Generates multiple logo variations with different layouts, styles
+- **[`tailwind-design-system`](tailwind-design-system/)** — Build production-ready component libraries with Tailwind CSS using CVA, compound components, design tokens, and theming.
+- **[`tailwind-theme-builder`](tailwind-theme-builder/)** — Set up Tailwind v4 with shadcn/ui themed UI. Workflow: install dependencies, configure CSS variables with @theme inline, set up dark mode, v
+- **[`theme-factory`](theme-factory/)** — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set t
+- **[`top-design`](top-design/)** — Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions "premium website", "p
+- **[`typography-audit`](typography-audit/)** — Audits web typography for punctuation, font selection, sizing, spacing, OpenType features, hierarchy, layout, typeface pairing, brand identi
+- **[`ui-animation`](ui-animation/)** — Creates, reviews, and debugs UI motion and animation implementations. Covers springs, gestures, drag interactions, clip-path reveals, easing
+- **[`ui-audit`](ui-audit/)** — Audits web UI quality across accessibility, interaction, forms, typography, navigation, layout, performance, motion, and microcopy. Use when
+- **[`ui-design`](ui-design/)** — Comprehensive UI design skill covering fundamentals, patterns, and anti-patterns. Layout, typography, color, spacing, accessibility, motion,
+- **[`ui-design-system`](ui-design-system/)** — UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, 
+- **[`ui-ux-pro-max`](ui-ux-pro-max/)** — UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines
+- **[`uiux-design-review`](uiux-design-review/)** — Comprehensive design review for websites and desktop applications with extensive accessibility analysis. Use this skill when users ask you t
+- **[`ux-audit`](ux-audit/)** — Dogfood web apps — browse as a real user, notice friction, document findings. Adopts a user persona, tracks emotional friction (trust, anxie
+- **[`ux-heuristics`](ux-heuristics/)** — Evaluate and improve interface usability using heuristic analysis. Use when the user mentions "usability audit", "UX review", "users are con
+- **[`ux-researcher-designer`](ux-researcher-designer/)** — UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testin
+- **[`uxly`](uxly/)** — Scan web pages for UI consistency issues — misalignment, bad contrast, near-miss colors, inconsistent spacing, and more. Requires Chrome Dev
+- **[`visual-design-foundations`](visual-design-foundations/)** — Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design 
+- **[`visual-storytelling-design`](visual-storytelling-design/)** — Use when creating data journalism, presentations, infographics, or visual stories that need to communicate data insights through narrative s
+- **[`visual-testing`](visual-testing/)** — Use for visual regression testing to catch unintended UI changes. Covers Chromatic (Storybook integration), Percy (BrowserStack), BackstopJS
+- **[`web-component-design`](web-component-design/)** — Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when 
+- **[`web-design`](web-design/)** — CSS implementation patterns for layout, typography, color, spacing, and responsive design. Complements ui-design (fundamentals) with code-fo
+- **[`web-design-builder`](web-design-builder/)** — Create and refactor HTML5/JavaScript web designs from specifications or descriptions. Generates complete, accessible, responsive web designs
+- **[`web-design-guidelines`](web-design-guidelines/)** — Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX"
+- **[`web-perf`](web-perf/)** — Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (FCP, LCP, TBT, CLS, Speed Index), identifies render-blocking r
+- **[`web-performance-optimization`](web-performance-optimization/)** — Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime perf
+- **[`web-quality-audit`](web-quality-audit/)** — Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to "audit my site", "review web
+- **[`web-to-markdown`](web-to-markdown/)** — Use ONLY when the user explicitly says: ''use the skill web-to-markdown ...'' (or ''use a skill web-to-markdown ...''). Converts webpage URL
+- **[`web-typography`](web-typography/)** — Select, pair, and implement typefaces for web projects. Use when the user mentions "font pairing", "which typeface", "line height", "respons
+- **[`webapp-testing`](webapp-testing/)** — Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI be

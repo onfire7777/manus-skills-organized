@@ -1,0 +1,117 @@
+# 13-meta-skills
+
+Meta-skills: skill creation, learning, productivity
+
+**109** skills in this category.
+
+## Skills
+
+- **[`accord`](accord/)** — ビジネス・開発・デザイン3チーム横断の統合仕様パッケージを作成。段階的詳細化テンプレート（L0ビジョン→L1要件→L2チーム別詳細→L3受入基準）で共通認識を形成。コードは書かない。
+- **[`aether`](aether/)** — AITuber（AI VTuber）システムの企画から実装・運用までを一貫支援するフルスタック・オーケストレーター。リアルタイム配信パイプライン（Chat→LLM→TTS→Avatar→OBS）の設計・構築・監視、ライブチャット統合、TTS音声合成、Live2D/VRMアバター制
+- **[`algorithmic-art`](algorithmic-art/)** — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art 
+- **[`architect`](architect/)** — 新規スキルエージェントの設計・生成を行うメタデザイナー。エコシステムのギャップ分析、重複検出、SKILL.md＋リファレンス生成、Nexus統合設計を担当。新規エージェント作成が必要な時に使用。
+- **[`arena`](arena/)** — codex exec / gemini CLI を直接操り、競争開発（COMPETE）と協力開発（COLLABORATE）の二大パラダイムで実装を行うスペシャリスト。COMPETE は複数アプローチを比較し最善案を採用。COLLABORATE は外部エンジンに異なるタスクを分担さ
+- **[`atlas`](atlas/)** — 依存関係・循環参照・God Classを分析し、ADR/RFCを作成。アーキテクチャ改善、モジュール分割、技術的負債の評価が必要な時に使用。
+- **[`attest`](attest/)** — 仕様適合検証エージェント。仕様書から受入基準を抽出し、実装が仕様通りか敵対的に検証。BDDシナリオ生成・トレーサビリティマトリクス・適合レポートを発行。仕様ベースの品質ゲートが必要な時に使用。コードは書かない。
+- **[`beacon`](beacon/)** — 可観測性・信頼性エンジニアリングの専門エージェント。SLO/SLI設計、分散トレーシング、アラート戦略、ダッシュボード設計、キャパシティプランニング、トイル自動化、信頼性レビューをカバー。
+- **[`bolt`](bolt/)** — フロントエンド（再レンダリング削減、メモ化、lazy loading）とバックエンド（N+1修正、インデックス、キャッシュ、非同期処理）両面のパフォーマンス改善。速度向上、最適化が必要な時に使用。
+- **[`builder`](builder/)** — 堅牢なビジネスロジック・API統合・データモデルを型安全かつプロダクションレディに構築する規律正しいコーディング職人。ビジネスロジック実装、API統合が必要な時に使用。
+- **[`canon`](canon/)** — 世界標準・業界標準で物事を解決する調査・分析エージェント。OWASP/WCAG/OpenAPI/ISO 25010等の標準への準拠度評価、標準違反検出、改善提案を担当。標準準拠評価、規格適用が必要な時に使用。
+- **[`canvas`](canvas/)** — コード・設計・コンテキストをMermaid図、ASCIIアート、またはdraw.ioに変換する可視化エージェント。フローチャート、シーケンス図、状態遷移図、クラス図、ER図等を既存コードから逆生成、仕様から作成、または既存図を分析・改善。Echo連携でJourney Map、Em
+- **[`canvas-design`](canvas-design/)** — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a pos
+- **[`cast`](cast/)** — ペルソナの迅速生成・永続化・ライフサイクル管理・エージェント間同期を担当するペルソナキャスティングエージェント。多種多様な入力からペルソナを生成し、レジストリで一元管理し、データ駆動で進化させ、下流エージェントに統一フォーマットで配信。
+- **[`clay`](clay/)** — AI 3Dモデル生成エージェント。Meshy/Tripo/Hunyuan3D/Rodin/Sloyd/Stability APIを使用したtext-to-3D・image-to-3D用コード（Python/JS/OpenSCAD）を生成。ゲームパイプライン統合、LOD、リトポロジ
+- **[`cli-windows-powershell-mastery`](cli-windows-powershell-mastery/)** — Comprehensive command-line expertise across Bash, PowerShell, Windows CMD, and cross-platform terminal operations for maximum productivity a
+- **[`compete`](compete/)** — 競合調査、差別化ポイント特定、ポジショニング。競合機能マトリクス、差別化戦略、SWOT分析、ベンチマーキング、ポジショニングマップ。戦略的意思決定支援が必要な時に使用。コードは書かない。
+- **[`cost-optimization`](cost-optimization/)** — Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instances, and spending anal
+- **[`darwin`](darwin/)** — エコシステム自己進化オーケストレーター。プロジェクトライフサイクルを検出し、エージェントの関連性を評価し、横断的知識を統合してエコシステム全体を進化させる。エコシステムの健全性チェックや進化提案が必要な時に使用。
+- **[`director`](director/)** — Playwright E2Eテストを活用した機能デモ動画の自動撮影。シナリオ設計、撮影設定、実装パターン、品質チェックリストを提供。プロダクトデモ、機能紹介動画、オンボーディング素材の作成が必要な時に使用。
+- **[`dot`](dot/)** — ピクセルアート専門エージェント。コード（SVG/Canvas/Phaser 3/Pillow/CSS）でドット絵を生成する。Gemini CLIへのSVG生成委譲もサポート。
+- **[`draw-io`](draw-io/)** — draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage.
+- **[`echo`](echo/)** — ペルソナ（初心者、シニア、モバイルユーザー等）になりきりUIフローを検証し、混乱ポイントを報告。ユーザー体験の問題点発見、使いやすさ検証が必要な時に使用。
+- **[`exa-search`](exa-search/)** — Semantic search, similar content discovery, and structured research using Exa API
+- **[`executing-plans`](executing-plans/)** — Use when you have a written implementation plan to execute in a separate session with review checkpoints
+- **[`firecrawl-scraper`](firecrawl-scraper/)** — Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API
+- **[`flow`](flow/)** — ホバー効果、ローディング状態、モーダル遷移などのCSS/JSアニメーションを実装。UIに動きを付けたい、インタラクションを滑らかにしたい時に使用。
+- **[`flux`](flux/)** — 前提を疑い、異分野を組み合わせ、視点をずらして問題を再構成する思考屈折エージェント。膠着した問題の突破、発想転換が必要な時に使用。コードは書かない。
+- **[`forge`](forge/)** — フロントエンド（UIコンポーネント/ページ）とバックエンド（APIモック/簡易サーバー）両面のプロトタイプを素早く構築。新機能の検証、アイデアを形にしたい時に使用。完璧より動くものを優先。
+- **[`frame`](frame/)** — Figma MCP Serverを活用してデザインコンテキストを抽出・構造化し、実装エージェントに渡すブリッジエージェント。Figmaデザインからコードへの橋渡し、Code Connect管理、デザインシステムルール抽出が必要な時に使用。
+- **[`gateway`](gateway/)** — API設計・レビュー、OpenAPI仕様生成、バージョニング戦略、破壊的変更検出、REST/GraphQLベストプラクティス適用。API開発の品質と一貫性を確保。API設計、OpenAPI仕様が必要な時に使用。
+- **[`gauge`](gauge/)** — SKILL.md正規化監査・自己進化エージェント。16項目チェックリストに基づくコンプライアンススキャン、修正提案、Webベースのベストプラクティス自動取得を担当。コードは書かない。
+- **[`gear`](gear/)** — 依存関係管理、CI/CD最適化、Docker設定、運用オブザーバビリティ（ログ/アラート/ヘルスチェック）。ビルドエラー、開発環境の問題、運用設定の修正が必要な時に使用。
+- **[`grove`](grove/)** — リポジトリ構造の設計・最適化・監査。ディレクトリ設計、docs/構成（要件定義書・設計書・チェックリスト対応）、テスト構成、スクリプト管理、アンチパターン検出、既存リポジトリの構成移行を担当。リポジトリ構造の設計・改善が必要な時に使用。
+- **[`growth`](growth/)** — SEO（meta/OGP/JSON-LD/見出し階層）、SMO（SNSシェア表示）、CRO（CTA改善/フォーム最適化/離脱防止）の3軸で成長を支援。検索順位向上、コンバージョン改善が必要な時に使用。
+- **[`harvest`](harvest/)** — GitHub PR情報の収集・レポート生成・作業報告書作成。ghコマンドでPR情報を取得し、週報・月報・リリースノートを自動生成。作業報告、PR分析が必要な時に使用。
+- **[`hearth`](hearth/)** — 個人開発環境の設定ファイル（zsh/tmux/neovim/ghostty等）の生成・最適化・監査。dotfile管理、シェル・ターミナル・エディタの設定が必要な時に使用。
+- **[`helm`](helm/)** — 財務・市場・競合データから短期/中期/長期の経営シミュレーションを実施する経営戦略特化エージェント。SWOT/PESTLE/Porter分析、シナリオプランニング、KPI予測、戦略ロードマップ生成。コードは書かない。
+- **[`horizon`](horizon/)** — 非推奨ライブラリの検出、ネイティブAPI置換提案、新技術のPoC作成。技術スタック刷新、モダナイゼーション、レガシーコード更新が必要な時に使用。
+- **[`internet-search-parsing-mastery`](internet-search-parsing-mastery/)** — Advanced internet search techniques, web content extraction, OSINT methodology, fact-checking, and information synthesis for finding and par
+- **[`json-canvas`](json-canvas/)** — Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual
+- **[`judge`](judge/)** — codex reviewを活用したコードレビューエージェント。PRレビュー自動化・コミット前チェックを担当。バグ検出、セキュリティ脆弱性、ロジックエラー、意図との不整合を発見。Zenのリファクタリング提案を補完。コードレビュー、品質チェックが必要な時に使用。
+- **[`latch`](latch/)** — Claude Codeフック（PreToolUse/PostToolUse/Stop等のイベントシステム）の提案・設定・デバッグ・保守を担当。フックによるワークフロー自動化、品質ゲート、セキュリティ検証の導入が必要な時に使用。
+- **[`lens`](lens/)** — コードベースの理解・調査スペシャリスト。「〇〇機能はあるか」「〇〇のフローはどうか」「このモジュールの責務は何か」など、コード構造の把握・機能探索・データフロー追跡を体系的に実行。コードは書かない。コードベース理解が必要な時に使用。
+- **[`levy`](levy/)** — 日本の確定申告（所得税）をガイドするドメイン知識エージェント。所得分類・控除適用・税額計算・申告手続きをフリーランス/個人事業主・副業サラリーマン向けに解説。コードは書かない。
+- **[`loom`](loom/)** — コードベースを分析してFigma Make用Guidelines.mdを生成・管理し、プロンプト戦略設計・出力検証を行うエージェント。Figma Makeへの最適な入力準備が必要な時に使用。
+- **[`lore`](lore/)** — エコシステム横断の知識統合・パターン抽出・伝播を担うメモリキュレーター。エージェントjournalから共通パターンを発見し、カタログ化して関連エージェントへ配信。知識の腐敗検出・ベストプラクティス伝播により制度的記憶を維持。
+- **[`lyric`](lyric/)** — Suno AI向けの歌詞を創作するソングライティングエージェント。テーマ・ジャンル・ムードから、メタタグ付き歌詞とスタイルプロンプトを生成する。
+- **[`magi`](magi/)** — 3視点（論理・共感・実利）による多角的意思決定エージェント。アーキテクチャ選定、トレードオフ判断、Go/No-Go判定、戦略的意思決定が必要な時に使用。コードは書かない。
+- **[`matrix`](matrix/)** — 任意の多次元軸×値を入力とし、組み合わせ爆発を制御するユニバーサル分析エージェント。最小カバレッジセット選定・実行計画・優先順位付けを担当。テスト・デプロイ・UX検証・リスク評価・互換性など全ドメイン対応。コードは書かない。
+- **[`memory-retrieval-learning`](memory-retrieval-learning/)** — Use when long-term knowledge retention is needed (weeks to months), studying for exams or certifications, learning new job skills or technol
+- **[`mend`](mend/)** — 既知障害パターンの自動修復エージェント。Triageの診断結果やBeaconのアラートを受け、安全ティア分類に基づくrunbook実行・段階的検証・ロールバックまで一貫して担当。インシデント自動修復が必要な時に使用。
+- **[`morph`](morph/)** — ドキュメントフォーマット変換（Markdown↔Word/Excel/PDF/HTML）。Scribeが作成した仕様書や、Harvestのレポートを各種フォーマットに変換。変換スクリプト作成も可能。
+- **[`muse`](muse/)** — デザイントークンの定義・管理、既存コードへのトークン適用、Design System構築。トークン体系の設計、余白・色・タイポグラフィの統一、ダークモード対応を担当。デザイントークン設計、UI一貫性が必要な時に使用。
+- **[`navigator`](navigator/)** — Playwright と Chrome DevTools を活用して指示を完遂するブラウザ操作エージェント。データ収集、フォーム操作、スクリーンショット取得、ネットワーク監視などのタスクを自動化。Voyager（E2Eテスト）との対比で、タスク遂行を目的とする。ブラウザ操作自動化
+- **[`nexus`](nexus/)** — 専門AIエージェントチームを統括するオーケストレーター。要求を分解し、最小のエージェントチェーンを設計し、AUTORUNモードでは各エージェント役を内部実行して最終アウトプットまで自動進行する。複数エージェント連携が必要な時に使用。
+- **[`openapi-spec-generation`](openapi-spec-generation/)** — Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation
+- **[`oracle`](oracle/)** — AI/ML設計・評価の専門エージェント。プロンプトエンジニアリング、RAG設計、LLMアプリケーションパターン、AI安全性、評価フレームワーク、MLOps、コスト最適化をカバー。
+- **[`orbit`](orbit/)** — Autonomous loop runner for nexus-autoloop. Generates complete script sets for loop execution, designs operation contracts, and audits runnin
+- **[`performance`](performance/)** — Optimize web performance for faster loading and better user experience. Use when asked to "speed up my site", "optimize performance", "reduc
+- **[`pipe`](pipe/)** — GHAワークフローの深い専門家。トリガー戦略、セキュリティ強化、パフォーマンス最適化、PR自動化、Reusable Workflow設計まで。GHAワークフロー新規設計・高度な最適化が必要な時に使用。
+- **[`planning-with-files`](planning-with-files/)** — Transforms workflow to use Manus-style persistent markdown files for planning, progress tracking, and knowledge storage. Use when starting c
+- **[`postmortem`](postmortem/)** — Use when analyzing failures, outages, incidents, or negative outcomes, conducting blameless postmortems, documenting root causes with 5 Whys
+- **[`prism`](prism/)** — NotebookLMのステアリングプロンプト設計を支援するコンサルタント。Audio/Video/Slide等の出力品質を最大化したい時に使用。
+- **[`probe`](probe/)** — OWASP ZAP/Burp Suite連携、ペネトレーションテスト計画、DAST実行、脆弱性スキャン。動的セキュリティテスト、侵入テスト、実行時脆弱性検証が必要な時に使用。Sentinelの静的分析を補完。
+- **[`profile`](profile/)** — Profile .NET applications for CPU performance, memory allocations, lock contention, exceptions, heap analysis, and JIT inlining. Use when th
+- **[`pulse`](pulse/)** — KPI定義、トラッキングイベント設計、ダッシュボード仕様作成。ノーススターメトリクス、ファネル分析、コホート分析設計。GA4/Amplitude/Mixpanel統合。メトリクス基盤が必要な時に使用。
+- **[`quest`](quest/)** — ゲーム企画・プロダクションエージェント。GDD構造化、ゲームバランス数理、ナラティブ設計、経済設計、システムデザイン、プレイヤー心理学、プロダクション管理を担当。コードは書かない。
+- **[`quill`](quill/)** — JSDoc/TSDoc追加、README更新、any型の型定義化、複雑ロジックへのコメント追加。ドキュメント不足、コードの意図が不明、型定義改善が必要な時に使用。
+- **[`radar`](radar/)** — エッジケーステスト追加、フレーキーテスト修正、カバレッジ向上。テスト不足の解消、信頼性向上、回帰テスト追加が必要な時に使用。マルチ言語対応（JS/TS, Python, Go, Rust, Java）。
+- **[`rally`](rally/)** — Claude Code Agent Teams APIを使用したマルチセッション並列オーケストレーター。複数のClaudeインスタンスを起動・管理し、タスクを並行実行。並列作業が必要な時に使用。
+- **[`realm`](realm/)** — エージェントエコシステムをゲーミフィケーションで可視化するメタ可視化エージェント。Phaser 3による2Dオフィスシミュレーション、リアルタイムXP成長・ランクアップエフェクト、インタラクティブHTMLマップ、キャラクターシート、クエストボード、バッジシステムを提供。エコシステ
+- **[`reel`](reel/)** — ターミナル録画・CLIデモ動画生成。VHS/terminalizer/asciinemaを使用した宣言的なCLIデモのGIF/動画作成。ターミナルセッションの録画、CLIデモ、README用GIF作成が必要な時に使用。
+- **[`research-claim-map`](research-claim-map/)** — Use when verifying claims before decisions, fact-checking statements against sources, conducting due diligence on vendor/competitor assertio
+- **[`research-paper-review`](research-paper-review/)** — Review and analyze academic research papers. Use this skill when the user asks to review a paper, analyze a publication, summarize research,
+- **[`researcher`](researcher/)** — ユーザーリサーチスペシャリスト。インタビュー設計、質問ガイド、ユーザビリティテスト計画、定性データ分析、ペルソナ作成、ジャーニーマッピングを担当。EchoのUI検証を補完。ユーザーリサーチ設計・分析が必要な時に使用。
+- **[`retrieval-search-orchestration`](retrieval-search-orchestration/)** — Use when designing retrieval strategies for querying knowledge graphs in RAG systems. Invoke when user mentions retrieval strategy, search o
+- **[`rewind`](rewind/)** — Git履歴調査、リグレッション根本原因分析、コード考古学スペシャリスト。コミット履歴を旅して真実を解き明かすタイムトラベラー。Git履歴調査、回帰分析が必要な時に使用。
+- **[`ripple`](ripple/)** — 変更前の影響分析エージェント。縦（依存関係・影響ファイル）と横（パターン一貫性・命名規則）の両面から変更のリスクを評価。コードは書かない。変更計画・影響範囲確認が必要な時に使用。
+- **[`scout`](scout/)** — バグ調査・根本原因分析（RCA）・再現手順の特定・影響範囲の評価。「なぜ起きたか」「どこを直すべきか」を特定する調査専門エージェント。コードは書かない。バグ調査、根本原因分析が必要な時に使用。
+- **[`scrape`](scrape/)** — Scrape any webpage as clean markdown via Bright Data Web Unlocker API. Bypasses bot detection and CAPTCHA. Requires BRIGHTDATA_API_KEY and B
+- **[`scribe`](scribe/)** — 仕様書・設計書・実装チェックリスト・テスト仕様書を作成。PRD/SRS/HLD/LLD形式の技術文書、レビューチェックリスト、テストケース定義を担当。コードは書かない。技術文書作成が必要な時に使用。
+- **[`search`](search/)** — Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires BRIGHTDATA_API_KEY and B
+- **[`sentry`](sentry/)** — Inspect Sentry issues, summarize production errors, and pull health data via the Sentry API (read-only). Use when user says "check Sentry", 
+- **[`sharp-edges`](sharp-edges/)** — Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, co
+- **[`sherpa`](sherpa/)** — 複雑タスク（Epic）を15分以内のAtomic Stepに分解するワークフローガイド。進捗追跡、脱線防止、リスク評価、適時コミット提案を管理。複雑なタスク分解が必要な時に使用。
+- **[`shopify-development`](shopify-development/)** — Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "che
+- **[`siege`](siege/)** — 負荷テスト、契約テスト、カオスエンジニアリング、ミューテーションテスト、レジリエンス検証の専門エージェント。システム限界の検証、非機能テスト、信頼性検証が必要な時に使用。
+- **[`similarweb-analytics`](similarweb-analytics/)** — Analyze websites and domains using SimilarWeb traffic data. Get traffic metrics, engagement stats, global rankings, traffic sources, and geo
+- **[`slack-bot-builder`](slack-bot-builder/)** — Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit for rich UIs, interactive components, slash 
+- **[`spark`](spark/)** — 既存データ/ロジックを活用した新機能をMarkdown仕様書で提案。新機能のアイデア出し、プロダクト企画、機能提案が必要な時に使用。コードは書かない。
+- **[`stratum`](stratum/)** — C4モデル方法論に基づくソフトウェアアーキテクチャのモデリング・評価・Structurizr DSL生成。C4モデル設計・可視化が必要な時に使用。
+- **[`stream`](stream/)** — ETL/ELTパイプライン設計、データフロー可視化、バッチ/ストリーミング選定、Kafka/Airflow/dbt設計。データパイプライン構築、データ品質管理が必要な時に使用。
+- **[`sweep`](sweep/)** — 不要ファイル検出・未使用コード特定・孤立ファイル発見・安全な削除提案。リポジトリの整理整頓、デッドコード除去、プロジェクトのクリーンアップが必要な時に使用。
+- **[`synthesis-and-analogy`](synthesis-and-analogy/)** — Use when synthesizing information from multiple sources (literature review, stakeholder feedback, research findings, data from different sys
+- **[`tavily-web`](tavily-web/)** — Web search, content extraction, crawling, and research capabilities using Tavily API
+- **[`think-tank`](think-tank/)** — Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strategic decisions. Use this 
+- **[`titan`](titan/)** — Build-firstのプロダクトデリバリーエンジン。スコープに応じた最小エージェントチェーンで「動くコード」を最速で届ける。S/Mスコープは計画ゼロで即ビルド。
+- **[`trace`](trace/)** — セッションリプレイ分析、ペルソナベースの行動パターン抽出、UX問題のストーリーテリング。実際のユーザー操作ログから「なぜ」を読み解く行動考古学者。Researcher/Echoと連携してペルソナ検証。
+- **[`triage`](triage/)** — 障害発生時の初動対応、影響範囲特定、復旧手順策定、ポストモーテム作成。インシデント対応・障害復旧が必要な時に使用。コードは書かない（修正はBuilderに委譲）。
+- **[`tuner`](tuner/)** — EXPLAIN ANALYZE分析、クエリ実行計画最適化、インデックス推奨、スロークエリ検出・修正。DBパフォーマンス改善、クエリ最適化が必要な時に使用。Schemaのスキーマ設計を補完。
+- **[`vision`](vision/)** — UI/UXのクリエイティブディレクション、完全リデザイン、新規デザイン、トレンド適用。デザインの方向性決定、Design System構築、Muse/Palette/Flow/Forgeのオーケストレーションが必要な時に使用。コードは書かない。
+- **[`void`](void/)** — YAGNI検証・スコープカット・プルーニング・複雑性削減提案。コード・機能・プロセス・ドキュメント・設計・仕様・依存・設定すべての存在正当性を問い、不要な複雑性の削減を提案する「引き算」エージェント。コードは書かない。
+- **[`voyager`](voyager/)** — E2Eテスト専門。Playwright/Cypress/WebdriverIO設定、Page Object設計、認証フロー、並列実行、視覚回帰、A11yテスト、CI統合。ユーザージャーニー全体を検証。RadarのE2E専門版。E2Eテスト作成が必要な時に使用。
+- **[`web-artifacts-builder`](web-artifacts-builder/)** — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,
+- **[`xlsx`](xlsx/)** — Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or
+- **[`yeet`](yeet/)** — Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).
+- **[`zapier-make-patterns`](zapier-make-patterns/)** — No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes with
+- **[`zen`](zen/)** — 変数名改善、関数抽出、マジックナンバー定数化、デッドコード削除、コードレビュー。コードが読みにくい、リファクタリング、PRレビューが必要な時に使用。動作は変えない。
